@@ -1,0 +1,16 @@
+question_id,language,topic,difficulty,question_text,option_a,option_b,option_c,option_d,correct_option,explanation
+j001,Java,OOP,Easy,Which keyword is used to inherit a class in Java?,extends,implements,super,this,A,'extends' is used for class inheritance in Java.
+j002,Java,OOP,Medium,Which of the following is NOT a pillar of OOP?,Encapsulation,Polymorphism,Compilation,Abstraction,C,"Compilation is not an OOP pillar. The four pillars are Encapsulation, Abstraction, Inheritance, Polymorphism."
+j003,Java,Data Types,Easy,What is the default value of a boolean variable in Java?,true,false,0,null,B,The default value of a boolean in Java is false.
+j004,Java,Collections,Medium,Which Java collection maintains insertion order and allows duplicates?,HashSet,TreeSet,ArrayList,HashMap,C,ArrayList maintains insertion order and allows duplicate elements.
+j005,Java,Exception Handling,Hard,Which clause is always executed whether an exception is thrown or not?,catch,finally,throws,throw,B,The 'finally' block always executes regardless of whether an exception occurred.
+c001,C,Pointers,Easy,Which operator is used to get the address of a variable in C?,&,*,->,.,A,The '&' (address-of) operator returns the memory address of a variable.
+c002,C,Arrays,Easy,Array indexing in C starts from?,1,0,-1,Depends on compiler,B,Array indices in C (and most languages) start from 0.
+c003,C,Pointers,Medium,What does the expression *ptr++ do?,Increments ptr then dereferences,Dereferences ptr then increments ptr,Dereferences ptr then increments value,Causes compile error,B,"Post-increment has lower precedence; the pointer is dereferenced first, then incremented."
+c004,C,Memory,Hard,Which function is used to allocate memory and also initialise it to zero?,malloc,calloc,realloc,alloc,B,'calloc' allocates memory and initialises every byte to zero.
+c005,C,Strings,Medium,Which function is used to find the length of a string in C?,len(),length(),strlen(),size(),C,strlen() from <string.h> returns the number of characters before the null terminator.
+cpp001,C++,OOP,Easy,Which concept allows a function to have multiple forms in C++?,Encapsulation,Polymorphism,Inheritance,Abstraction,B,Polymorphism allows functions / operators to have different behaviors based on context.
+cpp002,C++,OOP,Medium,A pure virtual function in C++ is declared using?,virtual func() = 0,abstract func(),pure func(),virtual func() {},A,A pure virtual function is declared by assigning = 0 in the declaration.
+cpp003,C++,Memory,Medium,Which operator should be used to deallocate memory allocated with 'new[]'?,free(),delete,delete[],dealloc,C,'delete[]' must be used to free arrays allocated with 'new[]'.
+cpp004,C++,STL,Hard,Which STL container provides O(1) average-case insertion and lookup?,std::vector,std::list,std::unordered_map,std::map,C,std::unordered_map uses hashing and provides O(1) average for insert/lookup.
+cpp005,C++,Basics,Easy,What is the correct syntax to declare a reference variable in C++?,int *ref = x,int &ref = x,int ref& = x,ref int = x,B,A reference is declared using '&' between the type and the variable name.
